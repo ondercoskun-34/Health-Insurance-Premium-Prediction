@@ -32,6 +32,8 @@ Python, Pandas, NumPy, Scikit-learn, XGBoost, Matplotlib, Seaborn, Streamlit
 
 ## Application
 
+
+
 The interactive Streamlit application estimates insurance costs based on age, BMI, gender, smoking status, number of children, and region.
 
 ## Installation
